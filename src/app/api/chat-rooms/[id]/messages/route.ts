@@ -6,6 +6,7 @@ import {currentDeploymentEnv} from "@/lib/current-deployment-env";
 import {ChatOpenAI} from "@langchain/openai";
 import {ChatAnthropic} from "@langchain/anthropic";
 import {ChatGoogleGenerativeAI} from "@langchain/google-genai";
+import {buildHealthDataContext} from "@/lib/healthos/context";
 
 export interface ChatMessage extends Prisma.ChatMessageGetPayload<{
     select: {
@@ -109,10 +110,7 @@ export async function POST(
 
     const messages = [
         {"role": "system" as const, "content": assistantMode.systemPrompt},
-        {
-            "role": "user" as const,
-            "content": `Health data sources: ${healthDataList.map((healthData) => `${healthData.type}: ${JSON.stringify(healthData.data)}`).join('\n')}`
-        },
+        {"role": "user" as const, "content": buildHealthDataContext(healthDataList)},
         ...chatMessages.map((message) => ({
             role: message.role.toLowerCase() as 'user' | 'assistant',
             content: message.content
