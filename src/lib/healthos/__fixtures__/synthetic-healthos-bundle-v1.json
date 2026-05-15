@@ -1,0 +1,67 @@
+{
+  "bundle_version": "1",
+  "generated_at": "2026-05-15T00:00:00Z",
+  "source_freshness": [
+    {
+      "source_family": "ehr_export_a",
+      "freshness_status": "fresh",
+      "last_successful_refresh": "2026-05-15T00:00:00Z"
+    },
+    {
+      "source_family": "wearable_export_a",
+      "freshness_status": "stale",
+      "last_successful_refresh": "2026-05-10T00:00:00Z"
+    }
+  ],
+  "landing_summary": [
+    {
+      "label": "Hemoglobin A1c",
+      "value": 5.4,
+      "unit": "%",
+      "as_of": "2026-05-01",
+      "source_family": "ehr_export_a"
+    },
+    {
+      "label": "Weight",
+      "value": 170,
+      "unit": "lb",
+      "as_of": "2026-05-15",
+      "source_family": "wearable_export_a"
+    }
+  ],
+  "clinician_packet": {
+    "generated_at": "2026-05-15T00:00:00Z",
+    "summary": "Synthetic patient has stable synthetic labs and no urgent synthetic flags.",
+    "sections": [
+      {
+        "title": "Synthetic Labs",
+        "items": ["Hemoglobin A1c 5.4% from synthetic EHR export."]
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "metric_key": "lab.a1c",
+      "value": 5.4,
+      "unit": "%",
+      "as_of": "2026-05-01"
+    },
+    {
+      "metric_key": "vital.weight",
+      "value": 170,
+      "unit": "lb",
+      "as_of": "2026-05-15"
+    }
+  ],
+  "provenance": [
+    {
+      "source_family": "ehr_export_a",
+      "record_count": 1
+    },
+    {
+      "source_family": "wearable_export_a",
+      "record_count": 1
+    }
+  ],
+  "warnings": ["Synthetic demo data only."]
+}
