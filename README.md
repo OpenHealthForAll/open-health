@@ -67,6 +67,8 @@
   </tr>
 </table>
 
+For structured medication and drug-code normalization in MCP clients, you can also connect the free zero-key [NIH RxNorm Drug Terminology MCP](https://mcpstamp.com/free-servers/nih-rxnorm-drug-terminology-mcp/).
+
 ## 🤔 Why We Built OpenHealth
 
 > - 💡 **Your health is your responsibility.**
