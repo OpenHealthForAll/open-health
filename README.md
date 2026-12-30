@@ -178,4 +178,7 @@ graph LR
 [![Email](https://img.shields.io/badge/Send_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sj@open-health.me)
 
 </div>
+## My First Contribution
 
+I have successfully forked and cloned this repository as part of my Git and GitHub learning journey.
+Practice branch: creating my first feature branch.
